@@ -23499,6 +23499,31 @@
       {
         "consumed_items": [
           {
+            "id": 258074297,
+            "quantity": 1
+          },
+          {
+            "id": 585466639,
+            "quantity": 45
+          },
+          {
+            "id": 1047477197,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.075
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
             "id": 1495014659,
             "quantity": 1
           },
@@ -23521,31 +23546,6 @@
         ],
         "level_requirements": {
           "level": 90,
-          "skill_id": 6
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.075
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 258074297,
-            "quantity": 1
-          },
-          {
-            "id": 585466639,
-            "quantity": 45
-          },
-          {
-            "id": 1047477197,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
           "skill_id": 6
         },
         "output_quantity": 1,
@@ -26159,7 +26159,7 @@
       {
         "consumed_items": [
           {
-            "id": 2050792704,
+            "id": 1611776313,
             "quantity": 1
           }
         ],
@@ -26174,7 +26174,7 @@
       {
         "consumed_items": [
           {
-            "id": 1611776313,
+            "id": 2050792704,
             "quantity": 1
           }
         ],
@@ -26309,21 +26309,6 @@
       {
         "consumed_items": [
           {
-            "id": 885073183,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 50,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 195985213,
             "quantity": 1
           }
@@ -26339,7 +26324,37 @@
       {
         "consumed_items": [
           {
+            "id": 885073183,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 50,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
             "id": 1574405051,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 15,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1396263623,
             "quantity": 1
           }
         ],
@@ -26378,21 +26393,6 @@
           "skill_id": 6
         },
         "output_quantity": 50,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 1396263623,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 15,
         "possibilities": {},
         "role": "producer"
       },
@@ -26444,7 +26444,7 @@
       {
         "consumed_items": [
           {
-            "id": 235495704,
+            "id": 745640067,
             "quantity": 1
           }
         ],
@@ -26459,7 +26459,7 @@
       {
         "consumed_items": [
           {
-            "id": 745640067,
+            "id": 235495704,
             "quantity": 1
           }
         ],
@@ -29639,21 +29639,6 @@
       {
         "consumed_items": [
           {
-            "id": 26203299,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 15,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 2069745282,
             "quantity": 1
           }
@@ -29663,6 +29648,21 @@
           "skill_id": 6
         },
         "output_quantity": 50,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 26203299,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 15,
         "possibilities": {},
         "role": "producer"
       },
@@ -29774,7 +29774,7 @@
       {
         "consumed_items": [
           {
-            "id": 1498267384,
+            "id": 794469085,
             "quantity": 1
           }
         ],
@@ -29789,7 +29789,7 @@
       {
         "consumed_items": [
           {
-            "id": 794469085,
+            "id": 1498267384,
             "quantity": 1
           }
         ],
@@ -31542,6 +31542,31 @@
       {
         "consumed_items": [
           {
+            "id": 697184892,
+            "quantity": 1
+          },
+          {
+            "id": 144400630,
+            "quantity": 30
+          },
+          {
+            "id": 214980690,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.0375
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
             "id": 1687447719,
             "quantity": 1
           },
@@ -31560,31 +31585,6 @@
         ],
         "level_requirements": {
           "level": 100,
-          "skill_id": 6
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.0375
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 697184892,
-            "quantity": 1
-          },
-          {
-            "id": 144400630,
-            "quantity": 30
-          },
-          {
-            "id": 214980690,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
           "skill_id": 6
         },
         "output_quantity": 1,
@@ -35059,7 +35059,7 @@
       {
         "consumed_items": [
           {
-            "id": 1990043028,
+            "id": 1465234254,
             "quantity": 1
           }
         ],
@@ -35074,7 +35074,7 @@
       {
         "consumed_items": [
           {
-            "id": 1465234254,
+            "id": 1990043028,
             "quantity": 1
           }
         ],
@@ -35359,7 +35359,7 @@
       {
         "consumed_items": [
           {
-            "id": 1092545496,
+            "id": 1745371881,
             "quantity": 1
           }
         ],
@@ -35374,7 +35374,7 @@
       {
         "consumed_items": [
           {
-            "id": 1745371881,
+            "id": 1092545496,
             "quantity": 1
           }
         ],
@@ -35434,21 +35434,6 @@
       {
         "consumed_items": [
           {
-            "id": 1941547438,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 750,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1982561264,
             "quantity": 1
           }
@@ -35458,6 +35443,21 @@
           "skill_id": 6
         },
         "output_quantity": 150,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1941547438,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 750,
         "possibilities": {},
         "role": "producer"
       },
@@ -35479,21 +35479,6 @@
       {
         "consumed_items": [
           {
-            "id": 964502726,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 45,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1704728837,
             "quantity": 1
           }
@@ -35509,7 +35494,7 @@
       {
         "consumed_items": [
           {
-            "id": 520231582,
+            "id": 964502726,
             "quantity": 1
           }
         ],
@@ -35517,7 +35502,22 @@
           "level": 1,
           "skill_id": 6
         },
-        "output_quantity": 15,
+        "output_quantity": 45,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1721931439,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 50,
         "possibilities": {},
         "role": "producer"
       },
@@ -35539,7 +35539,7 @@
       {
         "consumed_items": [
           {
-            "id": 1721931439,
+            "id": 520231582,
             "quantity": 1
           }
         ],
@@ -35547,7 +35547,7 @@
           "level": 1,
           "skill_id": 6
         },
-        "output_quantity": 50,
+        "output_quantity": 15,
         "possibilities": {},
         "role": "producer"
       },
@@ -35674,7 +35674,7 @@
       {
         "consumed_items": [
           {
-            "id": 1456566237,
+            "id": 635917545,
             "quantity": 1
           }
         ],
@@ -35689,7 +35689,7 @@
       {
         "consumed_items": [
           {
-            "id": 635917545,
+            "id": 1456566237,
             "quantity": 1
           }
         ],
@@ -35794,7 +35794,7 @@
       {
         "consumed_items": [
           {
-            "id": 1233539858,
+            "id": 1490463699,
             "quantity": 1
           }
         ],
@@ -35802,7 +35802,7 @@
           "level": 1,
           "skill_id": 6
         },
-        "output_quantity": 50,
+        "output_quantity": 75,
         "possibilities": {},
         "role": "producer"
       },
@@ -35824,7 +35824,7 @@
       {
         "consumed_items": [
           {
-            "id": 1490463699,
+            "id": 1233539858,
             "quantity": 1
           }
         ],
@@ -35832,7 +35832,7 @@
           "level": 1,
           "skill_id": 6
         },
-        "output_quantity": 75,
+        "output_quantity": 50,
         "possibilities": {},
         "role": "producer"
       },
@@ -35899,7 +35899,7 @@
       {
         "consumed_items": [
           {
-            "id": 1659555975,
+            "id": 1836388947,
             "quantity": 1
           }
         ],
@@ -35914,7 +35914,7 @@
       {
         "consumed_items": [
           {
-            "id": 1836388947,
+            "id": 1659555975,
             "quantity": 1
           }
         ],
@@ -35959,7 +35959,7 @@
       {
         "consumed_items": [
           {
-            "id": 1852277700,
+            "id": 2048178531,
             "quantity": 1
           }
         ],
@@ -35974,7 +35974,7 @@
       {
         "consumed_items": [
           {
-            "id": 2048178531,
+            "id": 1852277700,
             "quantity": 1
           }
         ],
@@ -36679,7 +36679,7 @@
       {
         "consumed_items": [
           {
-            "id": 1057564105,
+            "id": 1805581060,
             "quantity": 1
           }
         ],
@@ -36694,7 +36694,7 @@
       {
         "consumed_items": [
           {
-            "id": 1805581060,
+            "id": 1057564105,
             "quantity": 1
           }
         ],
@@ -40029,31 +40029,6 @@
       {
         "consumed_items": [
           {
-            "id": 1068118468,
-            "quantity": 1
-          },
-          {
-            "id": 282660928,
-            "quantity": 4
-          },
-          {
-            "id": 1580025475,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 90,
-          "skill_id": 10
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.3
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1876633027,
             "quantity": 1
           },
@@ -40069,6 +40044,31 @@
         "level_requirements": {
           "level": 1,
           "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.3
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1068118468,
+            "quantity": 1
+          },
+          {
+            "id": 282660928,
+            "quantity": 4
+          },
+          {
+            "id": 1580025475,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 90,
+          "skill_id": 10
         },
         "output_quantity": 1,
         "possibilities": {
@@ -50190,21 +50190,6 @@
       {
         "consumed_items": [
           {
-            "id": 866064270,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 5,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 447561570,
             "quantity": 1
           }
@@ -50214,6 +50199,21 @@
           "skill_id": 6
         },
         "output_quantity": 15,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 866064270,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 5,
         "possibilities": {},
         "role": "producer"
       },
@@ -50700,7 +50700,7 @@
       {
         "consumed_items": [
           {
-            "id": 1716871387,
+            "id": 1771174993,
             "quantity": 1
           }
         ],
@@ -50715,7 +50715,7 @@
       {
         "consumed_items": [
           {
-            "id": 1771174993,
+            "id": 1716871387,
             "quantity": 1
           }
         ],
@@ -50850,21 +50850,6 @@
       {
         "consumed_items": [
           {
-            "id": 2145267328,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 1,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 83640847,
             "quantity": 1
           }
@@ -50880,7 +50865,7 @@
       {
         "consumed_items": [
           {
-            "id": 1871358332,
+            "id": 2145267328,
             "quantity": 1
           }
         ],
@@ -50896,6 +50881,21 @@
         "consumed_items": [
           {
             "id": 119486624,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1871358332,
             "quantity": 1
           }
         ],
@@ -53486,31 +53486,6 @@
       {
         "consumed_items": [
           {
-            "id": 693082901,
-            "quantity": 1
-          },
-          {
-            "id": 6090002,
-            "quantity": 5
-          },
-          {
-            "id": 6070004,
-            "quantity": 2
-          }
-        ],
-        "level_requirements": {
-          "level": 60,
-          "skill_id": 10
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.01875
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 238865015,
             "quantity": 1
           },
@@ -53526,6 +53501,31 @@
         "level_requirements": {
           "level": 1,
           "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.01875
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 693082901,
+            "quantity": 1
+          },
+          {
+            "id": 6090002,
+            "quantity": 5
+          },
+          {
+            "id": 6070004,
+            "quantity": 2
+          }
+        ],
+        "level_requirements": {
+          "level": 60,
+          "skill_id": 10
         },
         "output_quantity": 1,
         "possibilities": {
@@ -58163,7 +58163,7 @@
       {
         "consumed_items": [
           {
-            "id": 838551025,
+            "id": 662990131,
             "quantity": 1
           }
         ],
@@ -58178,7 +58178,7 @@
       {
         "consumed_items": [
           {
-            "id": 662990131,
+            "id": 838551025,
             "quantity": 1
           }
         ],
@@ -62724,12 +62724,12 @@
           }
         ],
         "level_requirements": {
-          "level": 55,
+          "level": 60,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 830.0
+          "1": 3230.0
         },
         "role": "producer"
       },
@@ -62782,12 +62782,41 @@
           }
         ],
         "level_requirements": {
-          "level": 60,
+          "level": 55,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 3230.0
+          "1": 830.0
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 716579225,
+            "quantity": 1
+          },
+          {
+            "id": 253606511,
+            "quantity": 1
+          },
+          {
+            "id": 820437272,
+            "quantity": 1
+          },
+          {
+            "id": 3130002,
+            "quantity": 5
+          }
+        ],
+        "level_requirements": {
+          "level": 70,
+          "skill_id": 13
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 12800.0
         },
         "role": "producer"
       },
@@ -62846,35 +62875,6 @@
         "output_quantity": 1,
         "possibilities": {
           "1": 12830.0
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 716579225,
-            "quantity": 1
-          },
-          {
-            "id": 253606511,
-            "quantity": 1
-          },
-          {
-            "id": 820437272,
-            "quantity": 1
-          },
-          {
-            "id": 3130002,
-            "quantity": 5
-          }
-        ],
-        "level_requirements": {
-          "level": 70,
-          "skill_id": 13
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 12800.0
         },
         "role": "producer"
       }
@@ -65607,7 +65607,7 @@
       {
         "consumed_items": [
           {
-            "id": 25914117,
+            "id": 1376241150,
             "quantity": 1
           }
         ],
@@ -65622,7 +65622,7 @@
       {
         "consumed_items": [
           {
-            "id": 1376241150,
+            "id": 25914117,
             "quantity": 1
           }
         ],
@@ -65697,7 +65697,7 @@
       {
         "consumed_items": [
           {
-            "id": 109923480,
+            "id": 1460019951,
             "quantity": 1
           }
         ],
@@ -65712,7 +65712,7 @@
       {
         "consumed_items": [
           {
-            "id": 1460019951,
+            "id": 109923480,
             "quantity": 1
           }
         ],
@@ -65922,21 +65922,6 @@
       {
         "consumed_items": [
           {
-            "id": 1113191398,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 150,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 70162827,
             "quantity": 1
           }
@@ -65946,6 +65931,21 @@
           "skill_id": 6
         },
         "output_quantity": 45,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1113191398,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 150,
         "possibilities": {},
         "role": "producer"
       },
@@ -66162,6 +66162,21 @@
       {
         "consumed_items": [
           {
+            "id": 87520839,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 150,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
             "id": 1850616771,
             "quantity": 1
           }
@@ -66192,21 +66207,6 @@
       {
         "consumed_items": [
           {
-            "id": 87520839,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 150,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1851064756,
             "quantity": 1
           }
@@ -66222,7 +66222,7 @@
       {
         "consumed_items": [
           {
-            "id": 1183508390,
+            "id": 787682,
             "quantity": 1
           }
         ],
@@ -66237,7 +66237,7 @@
       {
         "consumed_items": [
           {
-            "id": 787682,
+            "id": 1183508390,
             "quantity": 1
           }
         ],
@@ -66522,21 +66522,6 @@
       {
         "consumed_items": [
           {
-            "id": 1628932837,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 150,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1477072395,
             "quantity": 1
           }
@@ -66546,6 +66531,21 @@
           "skill_id": 6
         },
         "output_quantity": 45,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1628932837,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 150,
         "possibilities": {},
         "role": "producer"
       },
@@ -66582,7 +66582,7 @@
       {
         "consumed_items": [
           {
-            "id": 299416366,
+            "id": 1564879150,
             "quantity": 1
           }
         ],
@@ -66597,7 +66597,7 @@
       {
         "consumed_items": [
           {
-            "id": 1564879150,
+            "id": 299416366,
             "quantity": 1
           }
         ],
@@ -66672,21 +66672,6 @@
       {
         "consumed_items": [
           {
-            "id": 1645581584,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 50,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 256396301,
             "quantity": 1
           }
@@ -66696,6 +66681,21 @@
           "skill_id": 6
         },
         "output_quantity": 5,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1645581584,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 50,
         "possibilities": {},
         "role": "producer"
       },
@@ -66912,7 +66912,7 @@
       {
         "consumed_items": [
           {
-            "id": 160784675,
+            "id": 1981858022,
             "quantity": 1
           }
         ],
@@ -66927,7 +66927,7 @@
       {
         "consumed_items": [
           {
-            "id": 1981858022,
+            "id": 160784675,
             "quantity": 1
           }
         ],
@@ -67017,7 +67017,7 @@
       {
         "consumed_items": [
           {
-            "id": 1466357367,
+            "id": 656747139,
             "quantity": 1
           }
         ],
@@ -67032,7 +67032,7 @@
       {
         "consumed_items": [
           {
-            "id": 656747139,
+            "id": 1466357367,
             "quantity": 1
           }
         ],
@@ -72460,7 +72460,7 @@
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 20.0
+          "1": 19.0
         },
         "role": "producer"
       },
@@ -72477,7 +72477,7 @@
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 19.0
+          "1": 20.0
         },
         "role": "producer"
       }
@@ -75181,7 +75181,7 @@
       {
         "consumed_items": [
           {
-            "id": 1402663530,
+            "id": 734102148,
             "quantity": 1
           }
         ],
@@ -75196,7 +75196,7 @@
       {
         "consumed_items": [
           {
-            "id": 734102148,
+            "id": 1402663530,
             "quantity": 1
           }
         ],
@@ -75241,21 +75241,6 @@
       {
         "consumed_items": [
           {
-            "id": 693082901,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 750,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1116436941,
             "quantity": 1
           }
@@ -75265,6 +75250,21 @@
           "skill_id": 6
         },
         "output_quantity": 150,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 693082901,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 750,
         "possibilities": {},
         "role": "producer"
       },
@@ -75616,7 +75616,7 @@
       {
         "consumed_items": [
           {
-            "id": 1968071328,
+            "id": 2042487657,
             "quantity": 1
           }
         ],
@@ -75631,7 +75631,7 @@
       {
         "consumed_items": [
           {
-            "id": 2042487657,
+            "id": 1968071328,
             "quantity": 1
           }
         ],
@@ -75931,7 +75931,7 @@
       {
         "consumed_items": [
           {
-            "id": 1970630433,
+            "id": 1421673228,
             "quantity": 1
           }
         ],
@@ -75946,7 +75946,7 @@
       {
         "consumed_items": [
           {
-            "id": 1421673228,
+            "id": 1970630433,
             "quantity": 1
           }
         ],
@@ -76126,21 +76126,6 @@
       {
         "consumed_items": [
           {
-            "id": 1792131479,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 5,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1833960329,
             "quantity": 1
           }
@@ -76156,7 +76141,7 @@
       {
         "consumed_items": [
           {
-            "id": 492777521,
+            "id": 930957245,
             "quantity": 1
           }
         ],
@@ -76171,7 +76156,22 @@
       {
         "consumed_items": [
           {
-            "id": 930957245,
+            "id": 1792131479,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 5,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 492777521,
             "quantity": 1
           }
         ],
@@ -76231,7 +76231,7 @@
       {
         "consumed_items": [
           {
-            "id": 1167568210,
+            "id": 1207373482,
             "quantity": 1
           }
         ],
@@ -76246,7 +76246,7 @@
       {
         "consumed_items": [
           {
-            "id": 1207373482,
+            "id": 1167568210,
             "quantity": 1
           }
         ],
@@ -80556,7 +80556,7 @@
       {
         "consumed_items": [
           {
-            "id": 2101136478,
+            "id": 1032219582,
             "quantity": 1
           }
         ],
@@ -80571,7 +80571,7 @@
       {
         "consumed_items": [
           {
-            "id": 1032219582,
+            "id": 2101136478,
             "quantity": 1
           }
         ],
@@ -80706,21 +80706,6 @@
       {
         "consumed_items": [
           {
-            "id": 1797301511,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 150,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 401302447,
             "quantity": 1
           }
@@ -80736,7 +80721,7 @@
       {
         "consumed_items": [
           {
-            "id": 853252142,
+            "id": 1797301511,
             "quantity": 1
           }
         ],
@@ -80744,7 +80729,7 @@
           "level": 1,
           "skill_id": 6
         },
-        "output_quantity": 45,
+        "output_quantity": 150,
         "possibilities": {},
         "role": "producer"
       },
@@ -80760,6 +80745,21 @@
           "skill_id": 6
         },
         "output_quantity": 150,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 853252142,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 45,
         "possibilities": {},
         "role": "producer"
       },
@@ -80871,21 +80871,6 @@
       {
         "consumed_items": [
           {
-            "id": 1330465476,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 150,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1640228783,
             "quantity": 1
           }
@@ -80895,6 +80880,21 @@
           "skill_id": 6
         },
         "output_quantity": 750,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1330465476,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 150,
         "possibilities": {},
         "role": "producer"
       },
@@ -80991,7 +80991,7 @@
       {
         "consumed_items": [
           {
-            "id": 1201269847,
+            "id": 1132378672,
             "quantity": 1
           }
         ],
@@ -81006,7 +81006,7 @@
       {
         "consumed_items": [
           {
-            "id": 1132378672,
+            "id": 1201269847,
             "quantity": 1
           }
         ],
@@ -81126,21 +81126,6 @@
       {
         "consumed_items": [
           {
-            "id": 1777096041,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 150,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 349674191,
             "quantity": 1
           }
@@ -81150,6 +81135,21 @@
           "skill_id": 6
         },
         "output_quantity": 750,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1777096041,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 150,
         "possibilities": {},
         "role": "producer"
       },
@@ -81336,7 +81336,7 @@
       {
         "consumed_items": [
           {
-            "id": 1541107316,
+            "id": 1113568916,
             "quantity": 1
           }
         ],
@@ -81344,7 +81344,7 @@
           "level": 1,
           "skill_id": 6
         },
-        "output_quantity": 15,
+        "output_quantity": 50,
         "possibilities": {},
         "role": "producer"
       },
@@ -81366,6 +81366,21 @@
       {
         "consumed_items": [
           {
+            "id": 1541107316,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 15,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
             "id": 1327243115,
             "quantity": 1
           }
@@ -81375,21 +81390,6 @@
           "skill_id": 6
         },
         "output_quantity": 5,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 1113568916,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 50,
         "possibilities": {},
         "role": "producer"
       },
@@ -81846,7 +81846,7 @@
       {
         "consumed_items": [
           {
-            "id": 608353992,
+            "id": 615676455,
             "quantity": 1
           }
         ],
@@ -81861,7 +81861,7 @@
       {
         "consumed_items": [
           {
-            "id": 615676455,
+            "id": 608353992,
             "quantity": 1
           }
         ],
@@ -82026,7 +82026,7 @@
       {
         "consumed_items": [
           {
-            "id": 641898167,
+            "id": 1908282857,
             "quantity": 1
           }
         ],
@@ -82041,7 +82041,7 @@
       {
         "consumed_items": [
           {
-            "id": 1908282857,
+            "id": 641898167,
             "quantity": 1
           }
         ],
@@ -82146,7 +82146,7 @@
       {
         "consumed_items": [
           {
-            "id": 1876633027,
+            "id": 982285702,
             "quantity": 1
           }
         ],
@@ -82161,7 +82161,7 @@
       {
         "consumed_items": [
           {
-            "id": 982285702,
+            "id": 1876633027,
             "quantity": 1
           }
         ],
@@ -82386,7 +82386,7 @@
       {
         "consumed_items": [
           {
-            "id": 1124560435,
+            "id": 148416223,
             "quantity": 1
           }
         ],
@@ -82401,7 +82401,7 @@
       {
         "consumed_items": [
           {
-            "id": 148416223,
+            "id": 1124560435,
             "quantity": 1
           }
         ],
@@ -83306,31 +83306,6 @@
       {
         "consumed_items": [
           {
-            "id": 219541265,
-            "quantity": 1
-          },
-          {
-            "id": 1069959598,
-            "quantity": 45
-          },
-          {
-            "id": 1866006436,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.075
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1352602844,
             "quantity": 1
           },
@@ -83346,6 +83321,31 @@
         "level_requirements": {
           "level": 40,
           "skill_id": 10
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.075
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 219541265,
+            "quantity": 1
+          },
+          {
+            "id": 1069959598,
+            "quantity": 45
+          },
+          {
+            "id": 1866006436,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
         },
         "output_quantity": 1,
         "possibilities": {
@@ -87321,27 +87321,6 @@
       {
         "consumed_items": [
           {
-            "id": 922569704,
-            "quantity": 1
-          },
-          {
-            "id": 2090002,
-            "quantity": 2
-          }
-        ],
-        "level_requirements": {
-          "level": 20,
-          "skill_id": 10
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.3
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 726338348,
             "quantity": 1
           },
@@ -87357,6 +87336,27 @@
         "level_requirements": {
           "level": 1,
           "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.3
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 922569704,
+            "quantity": 1
+          },
+          {
+            "id": 2090002,
+            "quantity": 2
+          }
+        ],
+        "level_requirements": {
+          "level": 20,
+          "skill_id": 10
         },
         "output_quantity": 1,
         "possibilities": {
@@ -87957,41 +87957,12 @@
           }
         ],
         "level_requirements": {
-          "level": 70,
+          "level": 40,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 12800.0
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 716579225,
-            "quantity": 1
-          },
-          {
-            "id": 253606511,
-            "quantity": 1
-          },
-          {
-            "id": 851232421,
-            "quantity": 1
-          },
-          {
-            "id": 1893904106,
-            "quantity": 5
-          }
-        ],
-        "level_requirements": {
-          "level": 60,
-          "skill_id": 13
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 3230.0
+          "1": 80.0
         },
         "role": "producer"
       },
@@ -88044,6 +88015,35 @@
           }
         ],
         "level_requirements": {
+          "level": 65,
+          "skill_id": 13
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 12830.0
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 716579225,
+            "quantity": 1
+          },
+          {
+            "id": 253606511,
+            "quantity": 1
+          },
+          {
+            "id": 851232421,
+            "quantity": 1
+          },
+          {
+            "id": 1893904106,
+            "quantity": 5
+          }
+        ],
+        "level_requirements": {
           "level": 55,
           "skill_id": 13
         },
@@ -88073,12 +88073,12 @@
           }
         ],
         "level_requirements": {
-          "level": 40,
+          "level": 60,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 80.0
+          "1": 3230.0
         },
         "role": "producer"
       },
@@ -88102,12 +88102,12 @@
           }
         ],
         "level_requirements": {
-          "level": 65,
+          "level": 70,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 12830.0
+          "1": 12800.0
         },
         "role": "producer"
       }
@@ -91147,12 +91147,12 @@
           }
         ],
         "level_requirements": {
-          "level": 65,
+          "level": 40,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 16000.0
+          "1": 1000.0
         },
         "role": "producer"
       },
@@ -91210,12 +91210,12 @@
           }
         ],
         "level_requirements": {
-          "level": 60,
+          "level": 65,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 8000.0
+          "1": 16000.0
         },
         "role": "producer"
       },
@@ -91231,12 +91231,12 @@
           }
         ],
         "level_requirements": {
-          "level": 40,
+          "level": 60,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 1000.0
+          "1": 8000.0
         },
         "role": "producer"
       }
@@ -95112,7 +95112,7 @@
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 20.0
+          "1": 19.0
         },
         "role": "producer"
       },
@@ -95129,7 +95129,7 @@
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 19.0
+          "1": 20.0
         },
         "role": "producer"
       }
@@ -100820,7 +100820,7 @@
       {
         "consumed_items": [
           {
-            "id": 639413153,
+            "id": 396103904,
             "quantity": 1
           }
         ],
@@ -100835,7 +100835,7 @@
       {
         "consumed_items": [
           {
-            "id": 396103904,
+            "id": 639413153,
             "quantity": 1
           }
         ],
@@ -100985,7 +100985,7 @@
       {
         "consumed_items": [
           {
-            "id": 555609069,
+            "id": 239386833,
             "quantity": 1
           }
         ],
@@ -101000,7 +101000,7 @@
       {
         "consumed_items": [
           {
-            "id": 239386833,
+            "id": 555609069,
             "quantity": 1
           }
         ],
@@ -101165,7 +101165,7 @@
       {
         "consumed_items": [
           {
-            "id": 624841678,
+            "id": 1394009161,
             "quantity": 1
           }
         ],
@@ -101173,7 +101173,7 @@
           "level": 1,
           "skill_id": 6
         },
-        "output_quantity": 50,
+        "output_quantity": 15,
         "possibilities": {},
         "role": "producer"
       },
@@ -101195,7 +101195,7 @@
       {
         "consumed_items": [
           {
-            "id": 1394009161,
+            "id": 624841678,
             "quantity": 1
           }
         ],
@@ -101203,7 +101203,7 @@
           "level": 1,
           "skill_id": 6
         },
-        "output_quantity": 15,
+        "output_quantity": 50,
         "possibilities": {},
         "role": "producer"
       },
@@ -101345,7 +101345,7 @@
       {
         "consumed_items": [
           {
-            "id": 1826278986,
+            "id": 1694898363,
             "quantity": 1
           }
         ],
@@ -101360,7 +101360,7 @@
       {
         "consumed_items": [
           {
-            "id": 1694898363,
+            "id": 1826278986,
             "quantity": 1
           }
         ],
@@ -101660,7 +101660,7 @@
       {
         "consumed_items": [
           {
-            "id": 240995661,
+            "id": 728445804,
             "quantity": 1
           }
         ],
@@ -101675,7 +101675,7 @@
       {
         "consumed_items": [
           {
-            "id": 728445804,
+            "id": 240995661,
             "quantity": 1
           }
         ],
@@ -107403,21 +107403,6 @@
       {
         "consumed_items": [
           {
-            "id": 1590006700,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 50,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1430000035,
             "quantity": 1
           }
@@ -107427,6 +107412,21 @@
           "skill_id": 6
         },
         "output_quantity": 15,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1590006700,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 50,
         "possibilities": {},
         "role": "producer"
       },
@@ -109140,29 +109140,6 @@
       {
         "consumed_items": [
           {
-            "id": 389773215,
-            "quantity": 1
-          },
-          {
-            "id": 11007,
-            "quantity": 1
-          },
-          {
-            "id": 253606511,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 60,
-          "skill_id": 7
-        },
-        "output_quantity": 20,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 98643046,
             "quantity": 1
           },
@@ -109180,6 +109157,29 @@
           "skill_id": 7
         },
         "output_quantity": 10,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 389773215,
+            "quantity": 1
+          },
+          {
+            "id": 11007,
+            "quantity": 1
+          },
+          {
+            "id": 253606511,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 60,
+          "skill_id": 7
+        },
+        "output_quantity": 20,
         "possibilities": {},
         "role": "producer"
       },
@@ -113629,12 +113629,41 @@
           }
         ],
         "level_requirements": {
-          "level": 65,
+          "level": 50,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 16000.0
+          "1": 2000.0
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 716579225,
+            "quantity": 1
+          },
+          {
+            "id": 253606511,
+            "quantity": 1
+          },
+          {
+            "id": 820437272,
+            "quantity": 1
+          },
+          {
+            "id": 3130002,
+            "quantity": 5
+          }
+        ],
+        "level_requirements": {
+          "level": 60,
+          "skill_id": 13
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 8000.0
         },
         "role": "producer"
       },
@@ -113716,41 +113745,12 @@
           }
         ],
         "level_requirements": {
-          "level": 60,
+          "level": 65,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 8000.0
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 716579225,
-            "quantity": 1
-          },
-          {
-            "id": 253606511,
-            "quantity": 1
-          },
-          {
-            "id": 820437272,
-            "quantity": 1
-          },
-          {
-            "id": 3130002,
-            "quantity": 5
-          }
-        ],
-        "level_requirements": {
-          "level": 50,
-          "skill_id": 13
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 2000.0
+          "1": 16000.0
         },
         "role": "producer"
       }
@@ -114571,7 +114571,7 @@
       {
         "consumed_items": [
           {
-            "id": 2014662030,
+            "id": 1033133550,
             "quantity": 1
           }
         ],
@@ -114586,7 +114586,7 @@
       {
         "consumed_items": [
           {
-            "id": 1033133550,
+            "id": 2014662030,
             "quantity": 1
           }
         ],
@@ -114676,7 +114676,7 @@
       {
         "consumed_items": [
           {
-            "id": 1029227885,
+            "id": 168526448,
             "quantity": 1
           }
         ],
@@ -114691,7 +114691,7 @@
       {
         "consumed_items": [
           {
-            "id": 168526448,
+            "id": 1029227885,
             "quantity": 1
           }
         ],
@@ -115246,27 +115246,6 @@
           }
         ],
         "level_requirements": {
-          "level": 70,
-          "skill_id": 13
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 1.0
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 716579225,
-            "quantity": 1
-          },
-          {
-            "id": 253606511,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
           "level": 65,
           "skill_id": 13
         },
@@ -115294,6 +115273,27 @@
         "output_quantity": 1,
         "possibilities": {
           "1": 64.0
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 716579225,
+            "quantity": 1
+          },
+          {
+            "id": 253606511,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 70,
+          "skill_id": 13
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 1.0
         },
         "role": "producer"
       }
@@ -117174,12 +117174,12 @@
           }
         ],
         "level_requirements": {
-          "level": 50,
+          "level": 40,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 2000.0
+          "1": 1000.0
         },
         "role": "producer"
       },
@@ -117203,12 +117203,12 @@
           }
         ],
         "level_requirements": {
-          "level": 55,
+          "level": 50,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 4000.0
+          "1": 2000.0
         },
         "role": "producer"
       },
@@ -117290,12 +117290,12 @@
           }
         ],
         "level_requirements": {
-          "level": 40,
+          "level": 55,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 1000.0
+          "1": 4000.0
         },
         "role": "producer"
       }
@@ -117615,7 +117615,7 @@
       {
         "consumed_items": [
           {
-            "id": 2113809370,
+            "id": 1960640170,
             "quantity": 1
           }
         ],
@@ -117630,7 +117630,7 @@
       {
         "consumed_items": [
           {
-            "id": 1960640170,
+            "id": 2113809370,
             "quantity": 1
           }
         ],
@@ -117720,7 +117720,7 @@
       {
         "consumed_items": [
           {
-            "id": 1146806026,
+            "id": 1591602523,
             "quantity": 1
           }
         ],
@@ -117735,7 +117735,7 @@
       {
         "consumed_items": [
           {
-            "id": 1591602523,
+            "id": 1146806026,
             "quantity": 1
           }
         ],
@@ -117900,7 +117900,7 @@
       {
         "consumed_items": [
           {
-            "id": 1352289490,
+            "id": 458161936,
             "quantity": 1
           }
         ],
@@ -117915,7 +117915,7 @@
       {
         "consumed_items": [
           {
-            "id": 458161936,
+            "id": 1352289490,
             "quantity": 1
           }
         ],
@@ -117945,7 +117945,7 @@
       {
         "consumed_items": [
           {
-            "id": 265703470,
+            "id": 657331360,
             "quantity": 1
           }
         ],
@@ -117960,7 +117960,7 @@
       {
         "consumed_items": [
           {
-            "id": 657331360,
+            "id": 265703470,
             "quantity": 1
           }
         ],
@@ -117990,21 +117990,6 @@
       {
         "consumed_items": [
           {
-            "id": 1857570617,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 50,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1564315145,
             "quantity": 1
           }
@@ -118014,6 +117999,21 @@
           "skill_id": 6
         },
         "output_quantity": 15,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1857570617,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 50,
         "possibilities": {},
         "role": "producer"
       },
@@ -118515,7 +118515,7 @@
       {
         "consumed_items": [
           {
-            "id": 354891578,
+            "id": 1828085396,
             "quantity": 1
           }
         ],
@@ -118530,7 +118530,7 @@
       {
         "consumed_items": [
           {
-            "id": 1828085396,
+            "id": 354891578,
             "quantity": 1
           }
         ],
@@ -123259,27 +123259,6 @@
           }
         ],
         "level_requirements": {
-          "level": 50,
-          "skill_id": 13
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 242.0
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 716579225,
-            "quantity": 1
-          },
-          {
-            "id": 253606511,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
           "level": 65,
           "skill_id": 13
         },
@@ -123322,12 +123301,12 @@
           }
         ],
         "level_requirements": {
-          "level": 70,
+          "level": 40,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 1.0
+          "1": 83.0
         },
         "role": "producer"
       },
@@ -123343,12 +123322,33 @@
           }
         ],
         "level_requirements": {
-          "level": 40,
+          "level": 50,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 83.0
+          "1": 242.0
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 716579225,
+            "quantity": 1
+          },
+          {
+            "id": 253606511,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 70,
+          "skill_id": 13
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 1.0
         },
         "role": "producer"
       },
@@ -129605,7 +129605,7 @@
       {
         "consumed_items": [
           {
-            "id": 1146337476,
+            "id": 1803029676,
             "quantity": 1
           }
         ],
@@ -129620,7 +129620,7 @@
       {
         "consumed_items": [
           {
-            "id": 1803029676,
+            "id": 1146337476,
             "quantity": 1
           }
         ],
@@ -129695,21 +129695,6 @@
       {
         "consumed_items": [
           {
-            "id": 1536765890,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 50,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1742152709,
             "quantity": 1
           }
@@ -129719,6 +129704,21 @@
           "skill_id": 6
         },
         "output_quantity": 15,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1536765890,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 50,
         "possibilities": {},
         "role": "producer"
       },
@@ -129860,7 +129860,7 @@
       {
         "consumed_items": [
           {
-            "id": 383402761,
+            "id": 508390063,
             "quantity": 1
           }
         ],
@@ -129875,7 +129875,7 @@
       {
         "consumed_items": [
           {
-            "id": 508390063,
+            "id": 383402761,
             "quantity": 1
           }
         ],
@@ -129920,21 +129920,6 @@
       {
         "consumed_items": [
           {
-            "id": 482209661,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 3,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1043616593,
             "quantity": 1
           }
@@ -129950,7 +129935,7 @@
       {
         "consumed_items": [
           {
-            "id": 1460999060,
+            "id": 482209661,
             "quantity": 1
           }
         ],
@@ -129966,6 +129951,21 @@
         "consumed_items": [
           {
             "id": 623683709,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 3,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1460999060,
             "quantity": 1
           }
         ],
@@ -130055,21 +130055,6 @@
       {
         "consumed_items": [
           {
-            "id": 1858500155,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 1,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1342482833,
             "quantity": 1
           }
@@ -130085,7 +130070,37 @@
       {
         "consumed_items": [
           {
+            "id": 1858500155,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
             "id": 489724302,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1115966209,
             "quantity": 1
           }
         ],
@@ -130116,21 +130131,6 @@
         "consumed_items": [
           {
             "id": 735626470,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 1,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 1115966209,
             "quantity": 1
           }
         ],
@@ -130422,7 +130422,7 @@
       {
         "consumed_items": [
           {
-            "id": 1103880848,
+            "id": 134252987,
             "quantity": 1
           }
         ],
@@ -130437,7 +130437,7 @@
       {
         "consumed_items": [
           {
-            "id": 134252987,
+            "id": 1103880848,
             "quantity": 1
           }
         ],
@@ -130512,7 +130512,7 @@
       {
         "consumed_items": [
           {
-            "id": 788220253,
+            "id": 7529329,
             "quantity": 1
           }
         ],
@@ -130527,7 +130527,7 @@
       {
         "consumed_items": [
           {
-            "id": 7529329,
+            "id": 788220253,
             "quantity": 1
           }
         ],
@@ -130572,21 +130572,6 @@
       {
         "consumed_items": [
           {
-            "id": 461922586,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 50,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1133136157,
             "quantity": 1
           }
@@ -130596,6 +130581,21 @@
           "skill_id": 6
         },
         "output_quantity": 15,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 461922586,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 50,
         "possibilities": {},
         "role": "producer"
       },
@@ -131794,7 +131794,7 @@
       {
         "consumed_items": [
           {
-            "id": 1226421648,
+            "id": 597402027,
             "quantity": 1
           }
         ],
@@ -131809,7 +131809,7 @@
       {
         "consumed_items": [
           {
-            "id": 597402027,
+            "id": 1226421648,
             "quantity": 1
           }
         ],
@@ -131944,7 +131944,7 @@
       {
         "consumed_items": [
           {
-            "id": 2126575163,
+            "id": 806412926,
             "quantity": 1
           }
         ],
@@ -131959,7 +131959,7 @@
       {
         "consumed_items": [
           {
-            "id": 806412926,
+            "id": 2126575163,
             "quantity": 1
           }
         ],
@@ -132364,21 +132364,6 @@
       {
         "consumed_items": [
           {
-            "id": 937545577,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 50,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1436869379,
             "quantity": 1
           }
@@ -132388,6 +132373,21 @@
           "skill_id": 6
         },
         "output_quantity": 75,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 937545577,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 50,
         "possibilities": {},
         "role": "producer"
       },
@@ -132424,7 +132424,7 @@
       {
         "consumed_items": [
           {
-            "id": 246839028,
+            "id": 1139617338,
             "quantity": 1
           }
         ],
@@ -132439,7 +132439,7 @@
       {
         "consumed_items": [
           {
-            "id": 1139617338,
+            "id": 246839028,
             "quantity": 1
           }
         ],
@@ -132529,7 +132529,7 @@
       {
         "consumed_items": [
           {
-            "id": 1967285043,
+            "id": 1381073895,
             "quantity": 1
           }
         ],
@@ -132537,7 +132537,7 @@
           "level": 1,
           "skill_id": 6
         },
-        "output_quantity": 15,
+        "output_quantity": 5,
         "possibilities": {},
         "role": "producer"
       },
@@ -132559,7 +132559,7 @@
       {
         "consumed_items": [
           {
-            "id": 1381073895,
+            "id": 1967285043,
             "quantity": 1
           }
         ],
@@ -132567,7 +132567,7 @@
           "level": 1,
           "skill_id": 6
         },
-        "output_quantity": 5,
+        "output_quantity": 15,
         "possibilities": {},
         "role": "producer"
       },
@@ -132634,7 +132634,7 @@
       {
         "consumed_items": [
           {
-            "id": 441797484,
+            "id": 605809785,
             "quantity": 1
           }
         ],
@@ -132649,7 +132649,7 @@
       {
         "consumed_items": [
           {
-            "id": 605809785,
+            "id": 441797484,
             "quantity": 1
           }
         ],
@@ -132904,7 +132904,7 @@
       {
         "consumed_items": [
           {
-            "id": 869310266,
+            "id": 1714839251,
             "quantity": 1
           }
         ],
@@ -132919,7 +132919,7 @@
       {
         "consumed_items": [
           {
-            "id": 1714839251,
+            "id": 869310266,
             "quantity": 1
           }
         ],
@@ -134432,21 +134432,6 @@
       {
         "consumed_items": [
           {
-            "id": 703313133,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 15,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 429722226,
             "quantity": 1
           }
@@ -134456,6 +134441,21 @@
           "skill_id": 6
         },
         "output_quantity": 50,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 703313133,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 15,
         "possibilities": {},
         "role": "producer"
       },
@@ -134537,21 +134537,6 @@
       {
         "consumed_items": [
           {
-            "id": 1907385327,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 150,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1762935714,
             "quantity": 1
           }
@@ -134568,6 +134553,21 @@
         "consumed_items": [
           {
             "id": 1431558369,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 150,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1907385327,
             "quantity": 1
           }
         ],
@@ -134642,7 +134642,7 @@
       {
         "consumed_items": [
           {
-            "id": 1239362512,
+            "id": 1908450289,
             "quantity": 1
           }
         ],
@@ -134650,7 +134650,7 @@
           "level": 1,
           "skill_id": 6
         },
-        "output_quantity": 15,
+        "output_quantity": 50,
         "possibilities": {},
         "role": "producer"
       },
@@ -134672,22 +134672,7 @@
       {
         "consumed_items": [
           {
-            "id": 1908450289,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 50,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 1943544311,
+            "id": 1239362512,
             "quantity": 1
           }
         ],
@@ -134703,6 +134688,21 @@
         "consumed_items": [
           {
             "id": 1732522724,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 15,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1943544311,
             "quantity": 1
           }
         ],
@@ -134882,21 +134882,6 @@
       {
         "consumed_items": [
           {
-            "id": 1666431616,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 3,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1747077511,
             "quantity": 1
           }
@@ -134912,7 +134897,7 @@
       {
         "consumed_items": [
           {
-            "id": 1553438138,
+            "id": 1666431616,
             "quantity": 1
           }
         ],
@@ -134942,7 +134927,7 @@
       {
         "consumed_items": [
           {
-            "id": 2065176870,
+            "id": 1553438138,
             "quantity": 1
           }
         ],
@@ -134957,7 +134942,7 @@
       {
         "consumed_items": [
           {
-            "id": 611828737,
+            "id": 2065176870,
             "quantity": 1
           }
         ],
@@ -134988,6 +134973,21 @@
         "consumed_items": [
           {
             "id": 239660917,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 3,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 611828737,
             "quantity": 1
           }
         ],
@@ -140142,7 +140142,7 @@
       {
         "consumed_items": [
           {
-            "id": 989354911,
+            "id": 247849960,
             "quantity": 1
           }
         ],
@@ -140157,7 +140157,7 @@
       {
         "consumed_items": [
           {
-            "id": 247849960,
+            "id": 989354911,
             "quantity": 1
           }
         ],
@@ -145039,31 +145039,6 @@
       {
         "consumed_items": [
           {
-            "id": 1797301511,
-            "quantity": 1
-          },
-          {
-            "id": 585466639,
-            "quantity": 50
-          },
-          {
-            "id": 1047477197,
-            "quantity": 2
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.01875
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1801762163,
             "quantity": 1
           },
@@ -145082,6 +145057,31 @@
         ],
         "level_requirements": {
           "level": 90,
+          "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.01875
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1797301511,
+            "quantity": 1
+          },
+          {
+            "id": 585466639,
+            "quantity": 50
+          },
+          {
+            "id": 1047477197,
+            "quantity": 2
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
           "skill_id": 6
         },
         "output_quantity": 1,
@@ -145153,12 +145153,12 @@
           }
         ],
         "level_requirements": {
-          "level": 55,
+          "level": 40,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 4000.0
+          "1": 1000.0
         },
         "role": "producer"
       },
@@ -145182,12 +145182,12 @@
           }
         ],
         "level_requirements": {
-          "level": 40,
+          "level": 65,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 1000.0
+          "1": 16000.0
         },
         "role": "producer"
       },
@@ -145240,12 +145240,12 @@
           }
         ],
         "level_requirements": {
-          "level": 50,
+          "level": 55,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 2000.0
+          "1": 4000.0
         },
         "role": "producer"
       },
@@ -145269,12 +145269,12 @@
           }
         ],
         "level_requirements": {
-          "level": 65,
+          "level": 50,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 16000.0
+          "1": 2000.0
         },
         "role": "producer"
       }
@@ -147731,6 +147731,27 @@
       {
         "consumed_items": [
           {
+            "id": 687015665,
+            "quantity": 1
+          },
+          {
+            "id": 4070004,
+            "quantity": 2
+          }
+        ],
+        "level_requirements": {
+          "level": 40,
+          "skill_id": 8
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.3
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
             "id": 1576306916,
             "quantity": 1
           },
@@ -147746,27 +147767,6 @@
         "level_requirements": {
           "level": 1,
           "skill_id": 6
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.3
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 687015665,
-            "quantity": 1
-          },
-          {
-            "id": 4070004,
-            "quantity": 2
-          }
-        ],
-        "level_requirements": {
-          "level": 40,
-          "skill_id": 8
         },
         "output_quantity": 1,
         "possibilities": {
@@ -149351,6 +149351,31 @@
       {
         "consumed_items": [
           {
+            "id": 885073183,
+            "quantity": 1
+          },
+          {
+            "id": 64403396,
+            "quantity": 30
+          },
+          {
+            "id": 1639666736,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.0375
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
             "id": 461922586,
             "quantity": 1
           },
@@ -149373,31 +149398,6 @@
         ],
         "level_requirements": {
           "level": 70,
-          "skill_id": 6
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.0375
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 885073183,
-            "quantity": 1
-          },
-          {
-            "id": 64403396,
-            "quantity": 30
-          },
-          {
-            "id": 1639666736,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
           "skill_id": 6
         },
         "output_quantity": 1,
@@ -156122,7 +156122,7 @@
       {
         "consumed_items": [
           {
-            "id": 301865969,
+            "id": 479534285,
             "quantity": 1
           }
         ],
@@ -156137,7 +156137,7 @@
       {
         "consumed_items": [
           {
-            "id": 479534285,
+            "id": 301865969,
             "quantity": 1
           }
         ],
@@ -156377,21 +156377,6 @@
       {
         "consumed_items": [
           {
-            "id": 640433239,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 3,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 13906573,
             "quantity": 1
           }
@@ -156407,7 +156392,7 @@
       {
         "consumed_items": [
           {
-            "id": 324805724,
+            "id": 640433239,
             "quantity": 1
           }
         ],
@@ -156423,6 +156408,21 @@
         "consumed_items": [
           {
             "id": 1830182651,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 3,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 324805724,
             "quantity": 1
           }
         ],
@@ -156482,7 +156482,7 @@
       {
         "consumed_items": [
           {
-            "id": 247928248,
+            "id": 249869053,
             "quantity": 1
           }
         ],
@@ -156497,7 +156497,7 @@
       {
         "consumed_items": [
           {
-            "id": 249869053,
+            "id": 247928248,
             "quantity": 1
           }
         ],
@@ -156662,7 +156662,7 @@
       {
         "consumed_items": [
           {
-            "id": 1409596491,
+            "id": 763048785,
             "quantity": 1
           }
         ],
@@ -156677,7 +156677,7 @@
       {
         "consumed_items": [
           {
-            "id": 763048785,
+            "id": 1409596491,
             "quantity": 1
           }
         ],
@@ -159877,35 +159877,6 @@
           }
         ],
         "level_requirements": {
-          "level": 60,
-          "skill_id": 13
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 3230.0
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 716579225,
-            "quantity": 1
-          },
-          {
-            "id": 1110015,
-            "quantity": 1
-          },
-          {
-            "id": 1686751445,
-            "quantity": 10
-          },
-          {
-            "id": 1893904106,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
           "level": 50,
           "skill_id": 13
         },
@@ -159935,12 +159906,12 @@
           }
         ],
         "level_requirements": {
-          "level": 65,
+          "level": 60,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 12830.0
+          "1": 3230.0
         },
         "role": "producer"
       },
@@ -159964,12 +159935,12 @@
           }
         ],
         "level_requirements": {
-          "level": 55,
+          "level": 40,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 830.0
+          "1": 80.0
         },
         "role": "producer"
       },
@@ -160022,12 +159993,41 @@
           }
         ],
         "level_requirements": {
-          "level": 40,
+          "level": 55,
           "skill_id": 13
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 80.0
+          "1": 830.0
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 716579225,
+            "quantity": 1
+          },
+          {
+            "id": 1110015,
+            "quantity": 1
+          },
+          {
+            "id": 1686751445,
+            "quantity": 10
+          },
+          {
+            "id": 1893904106,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 65,
+          "skill_id": 13
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 12830.0
         },
         "role": "producer"
       }
@@ -160726,27 +160726,6 @@
           }
         ],
         "level_requirements": {
-          "level": 70,
-          "skill_id": 13
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 1.0
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 716579225,
-            "quantity": 1
-          },
-          {
-            "id": 253606511,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
           "level": 65,
           "skill_id": 13
         },
@@ -160774,6 +160753,27 @@
         "output_quantity": 1,
         "possibilities": {
           "1": 64.0
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 716579225,
+            "quantity": 1
+          },
+          {
+            "id": 253606511,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 70,
+          "skill_id": 13
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 1.0
         },
         "role": "producer"
       }
@@ -161683,7 +161683,7 @@
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 20.0
+          "1": 19.0
         },
         "role": "producer"
       },
@@ -161700,7 +161700,7 @@
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 19.0
+          "1": 20.0
         },
         "role": "producer"
       }
@@ -165277,21 +165277,6 @@
       {
         "consumed_items": [
           {
-            "id": 914210746,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 750,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1787141005,
             "quantity": 1
           }
@@ -165307,7 +165292,22 @@
       {
         "consumed_items": [
           {
-            "id": 1680521255,
+            "id": 914210746,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 750,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1835535401,
             "quantity": 1
           }
         ],
@@ -165322,7 +165322,7 @@
       {
         "consumed_items": [
           {
-            "id": 1835535401,
+            "id": 1680521255,
             "quantity": 1
           }
         ],
@@ -165457,21 +165457,6 @@
       {
         "consumed_items": [
           {
-            "id": 1364915152,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 750,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1649014514,
             "quantity": 1
           }
@@ -165487,7 +165472,22 @@
       {
         "consumed_items": [
           {
-            "id": 1801762163,
+            "id": 1364915152,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 750,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 934415342,
             "quantity": 1
           }
         ],
@@ -165502,7 +165502,7 @@
       {
         "consumed_items": [
           {
-            "id": 934415342,
+            "id": 1801762163,
             "quantity": 1
           }
         ],
@@ -165772,21 +165772,6 @@
       {
         "consumed_items": [
           {
-            "id": 435908661,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 150,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1401990945,
             "quantity": 1
           }
@@ -165832,7 +165817,7 @@
       {
         "consumed_items": [
           {
-            "id": 394057527,
+            "id": 435908661,
             "quantity": 1
           }
         ],
@@ -165847,7 +165832,7 @@
       {
         "consumed_items": [
           {
-            "id": 1360610776,
+            "id": 394057527,
             "quantity": 1
           }
         ],
@@ -165855,7 +165840,7 @@
           "level": 1,
           "skill_id": 6
         },
-        "output_quantity": 50,
+        "output_quantity": 150,
         "possibilities": {},
         "role": "producer"
       },
@@ -165878,6 +165863,21 @@
         "consumed_items": [
           {
             "id": 1744723522,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 50,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1360610776,
             "quantity": 1
           }
         ],
@@ -166027,21 +166027,6 @@
       {
         "consumed_items": [
           {
-            "id": 676724672,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 150,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 731286772,
             "quantity": 1
           }
@@ -166051,6 +166036,21 @@
           "skill_id": 6
         },
         "output_quantity": 45,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 676724672,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 150,
         "possibilities": {},
         "role": "producer"
       },
@@ -166072,7 +166072,7 @@
       {
         "consumed_items": [
           {
-            "id": 1622482865,
+            "id": 1495014659,
             "quantity": 1
           }
         ],
@@ -166087,7 +166087,7 @@
       {
         "consumed_items": [
           {
-            "id": 1495014659,
+            "id": 1622482865,
             "quantity": 1
           }
         ],
@@ -166282,21 +166282,6 @@
       {
         "consumed_items": [
           {
-            "id": 1941851008,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 15,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1964571781,
             "quantity": 1
           }
@@ -166306,6 +166291,21 @@
           "skill_id": 6
         },
         "output_quantity": 50,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1941851008,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 15,
         "possibilities": {},
         "role": "producer"
       },
@@ -166357,21 +166357,6 @@
       {
         "consumed_items": [
           {
-            "id": 209725749,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 15,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1091979766,
             "quantity": 1
           }
@@ -166381,6 +166366,21 @@
           "skill_id": 6
         },
         "output_quantity": 150,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 209725749,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 15,
         "possibilities": {},
         "role": "producer"
       },
@@ -166417,21 +166417,6 @@
       {
         "consumed_items": [
           {
-            "id": 1769204878,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 50,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 667935943,
             "quantity": 1
           }
@@ -166456,6 +166441,21 @@
           "skill_id": 6
         },
         "output_quantity": 15,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1769204878,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 50,
         "possibilities": {},
         "role": "producer"
       },
@@ -166492,7 +166492,7 @@
       {
         "consumed_items": [
           {
-            "id": 1690374580,
+            "id": 1561194862,
             "quantity": 1
           }
         ],
@@ -166507,7 +166507,7 @@
       {
         "consumed_items": [
           {
-            "id": 1561194862,
+            "id": 1690374580,
             "quantity": 1
           }
         ],
@@ -167062,7 +167062,7 @@
       {
         "consumed_items": [
           {
-            "id": 1320364860,
+            "id": 772551420,
             "quantity": 1
           }
         ],
@@ -167077,7 +167077,7 @@
       {
         "consumed_items": [
           {
-            "id": 772551420,
+            "id": 1320364860,
             "quantity": 1
           }
         ],
@@ -171672,31 +171672,6 @@
       {
         "consumed_items": [
           {
-            "id": 1981897370,
-            "quantity": 1
-          },
-          {
-            "id": 4070004,
-            "quantity": 5
-          },
-          {
-            "id": 4050001,
-            "quantity": 2
-          }
-        ],
-        "level_requirements": {
-          "level": 40,
-          "skill_id": 8
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.15
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1657929932,
             "quantity": 1
           },
@@ -171712,6 +171687,31 @@
         "level_requirements": {
           "level": 1,
           "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.15
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1981897370,
+            "quantity": 1
+          },
+          {
+            "id": 4070004,
+            "quantity": 5
+          },
+          {
+            "id": 4050001,
+            "quantity": 2
+          }
+        ],
+        "level_requirements": {
+          "level": 40,
+          "skill_id": 8
         },
         "output_quantity": 1,
         "possibilities": {
@@ -177744,7 +177744,7 @@
       {
         "consumed_items": [
           {
-            "id": 894136413,
+            "id": 290870823,
             "quantity": 1
           }
         ],
@@ -177759,7 +177759,7 @@
       {
         "consumed_items": [
           {
-            "id": 290870823,
+            "id": 894136413,
             "quantity": 1
           }
         ],
@@ -177819,7 +177819,7 @@
       {
         "consumed_items": [
           {
-            "id": 1598024081,
+            "id": 620508449,
             "quantity": 1
           }
         ],
@@ -177834,7 +177834,7 @@
       {
         "consumed_items": [
           {
-            "id": 620508449,
+            "id": 1598024081,
             "quantity": 1
           }
         ],
@@ -178121,7 +178121,7 @@
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 20.0
+          "1": 19.0
         },
         "role": "producer"
       },
@@ -178138,7 +178138,7 @@
         },
         "output_quantity": 1,
         "possibilities": {
-          "1": 19.0
+          "1": 20.0
         },
         "role": "producer"
       }
@@ -178888,27 +178888,6 @@
       {
         "consumed_items": [
           {
-            "id": 751947139,
-            "quantity": 1
-          },
-          {
-            "id": 711364475,
-            "quantity": 2
-          }
-        ],
-        "level_requirements": {
-          "level": 100,
-          "skill_id": 8
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.0375
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1826672257,
             "quantity": 1
           },
@@ -178924,6 +178903,27 @@
         "level_requirements": {
           "level": 1,
           "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.0375
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 751947139,
+            "quantity": 1
+          },
+          {
+            "id": 711364475,
+            "quantity": 2
+          }
+        ],
+        "level_requirements": {
+          "level": 100,
+          "skill_id": 8
         },
         "output_quantity": 1,
         "possibilities": {
@@ -183381,7 +183381,7 @@
       {
         "consumed_items": [
           {
-            "id": 1644054609,
+            "id": 1911572067,
             "quantity": 1
           }
         ],
@@ -183396,7 +183396,7 @@
       {
         "consumed_items": [
           {
-            "id": 1911572067,
+            "id": 1644054609,
             "quantity": 1
           }
         ],
@@ -183621,21 +183621,6 @@
       {
         "consumed_items": [
           {
-            "id": 1795603932,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 15,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 793975188,
             "quantity": 1
           }
@@ -183645,6 +183630,21 @@
           "skill_id": 6
         },
         "output_quantity": 50,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1795603932,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 15,
         "possibilities": {},
         "role": "producer"
       },
@@ -183681,21 +183681,6 @@
       {
         "consumed_items": [
           {
-            "id": 1173969147,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 15,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 849875928,
             "quantity": 1
           }
@@ -183711,7 +183696,7 @@
       {
         "consumed_items": [
           {
-            "id": 855018787,
+            "id": 1173969147,
             "quantity": 1
           }
         ],
@@ -183727,6 +183712,21 @@
         "consumed_items": [
           {
             "id": 1837748137,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 15,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 855018787,
             "quantity": 1
           }
         ],
@@ -183936,7 +183936,7 @@
       {
         "consumed_items": [
           {
-            "id": 891693634,
+            "id": 1598465065,
             "quantity": 1
           }
         ],
@@ -183951,7 +183951,7 @@
       {
         "consumed_items": [
           {
-            "id": 1598465065,
+            "id": 891693634,
             "quantity": 1
           }
         ],
@@ -184116,7 +184116,7 @@
       {
         "consumed_items": [
           {
-            "id": 1297341889,
+            "id": 688829506,
             "quantity": 1
           }
         ],
@@ -184131,7 +184131,7 @@
       {
         "consumed_items": [
           {
-            "id": 688829506,
+            "id": 1297341889,
             "quantity": 1
           }
         ],
@@ -189674,31 +189674,6 @@
       {
         "consumed_items": [
           {
-            "id": 1950412037,
-            "quantity": 1
-          },
-          {
-            "id": 2069757207,
-            "quantity": 5
-          },
-          {
-            "id": 35270576,
-            "quantity": 2
-          }
-        ],
-        "level_requirements": {
-          "level": 100,
-          "skill_id": 6
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.075
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 442283306,
             "quantity": 1
           },
@@ -189713,6 +189688,31 @@
         ],
         "level_requirements": {
           "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.075
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1950412037,
+            "quantity": 1
+          },
+          {
+            "id": 2069757207,
+            "quantity": 5
+          },
+          {
+            "id": 35270576,
+            "quantity": 2
+          }
+        ],
+        "level_requirements": {
+          "level": 100,
           "skill_id": 6
         },
         "output_quantity": 1,
@@ -192003,31 +192003,6 @@
       {
         "consumed_items": [
           {
-            "id": 1790099921,
-            "quantity": 1
-          },
-          {
-            "id": 4070004,
-            "quantity": 5
-          },
-          {
-            "id": 4050001,
-            "quantity": 2
-          }
-        ],
-        "level_requirements": {
-          "level": 40,
-          "skill_id": 8
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.3
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 975181088,
             "quantity": 1
           },
@@ -192043,6 +192018,31 @@
         "level_requirements": {
           "level": 1,
           "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.3
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1790099921,
+            "quantity": 1
+          },
+          {
+            "id": 4070004,
+            "quantity": 5
+          },
+          {
+            "id": 4050001,
+            "quantity": 2
+          }
+        ],
+        "level_requirements": {
+          "level": 40,
+          "skill_id": 8
         },
         "output_quantity": 1,
         "possibilities": {
@@ -198774,7 +198774,7 @@
       {
         "consumed_items": [
           {
-            "id": 2093133827,
+            "id": 1762018229,
             "quantity": 1
           }
         ],
@@ -198804,7 +198804,7 @@
       {
         "consumed_items": [
           {
-            "id": 1762018229,
+            "id": 2093133827,
             "quantity": 1
           }
         ],
@@ -198894,21 +198894,6 @@
       {
         "consumed_items": [
           {
-            "id": 143173239,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 50,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 182711809,
             "quantity": 1
           }
@@ -198924,7 +198909,22 @@
       {
         "consumed_items": [
           {
-            "id": 1603255346,
+            "id": 143173239,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 50,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 2032581752,
             "quantity": 1
           }
         ],
@@ -198939,7 +198939,7 @@
       {
         "consumed_items": [
           {
-            "id": 2032581752,
+            "id": 1603255346,
             "quantity": 1
           }
         ],
@@ -199134,7 +199134,7 @@
       {
         "consumed_items": [
           {
-            "id": 958309821,
+            "id": 1948257225,
             "quantity": 1
           }
         ],
@@ -199149,7 +199149,7 @@
       {
         "consumed_items": [
           {
-            "id": 1948257225,
+            "id": 958309821,
             "quantity": 1
           }
         ],
@@ -199179,21 +199179,6 @@
       {
         "consumed_items": [
           {
-            "id": 413575671,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 45,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 955495530,
             "quantity": 1
           }
@@ -199203,6 +199188,21 @@
           "skill_id": 6
         },
         "output_quantity": 750,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 413575671,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 45,
         "possibilities": {},
         "role": "producer"
       },
@@ -199329,7 +199329,7 @@
       {
         "consumed_items": [
           {
-            "id": 163977632,
+            "id": 1539382157,
             "quantity": 1
           }
         ],
@@ -199344,7 +199344,7 @@
       {
         "consumed_items": [
           {
-            "id": 1539382157,
+            "id": 163977632,
             "quantity": 1
           }
         ],
@@ -199659,7 +199659,7 @@
       {
         "consumed_items": [
           {
-            "id": 239180154,
+            "id": 1026268107,
             "quantity": 1
           }
         ],
@@ -199674,7 +199674,7 @@
       {
         "consumed_items": [
           {
-            "id": 1026268107,
+            "id": 239180154,
             "quantity": 1
           }
         ],
@@ -199764,7 +199764,7 @@
       {
         "consumed_items": [
           {
-            "id": 552382361,
+            "id": 713414906,
             "quantity": 1
           }
         ],
@@ -199779,7 +199779,7 @@
       {
         "consumed_items": [
           {
-            "id": 713414906,
+            "id": 552382361,
             "quantity": 1
           }
         ],
@@ -199839,7 +199839,7 @@
       {
         "consumed_items": [
           {
-            "id": 436863169,
+            "id": 409676905,
             "quantity": 1
           }
         ],
@@ -199854,7 +199854,7 @@
       {
         "consumed_items": [
           {
-            "id": 409676905,
+            "id": 436863169,
             "quantity": 1
           }
         ],
@@ -199989,7 +199989,7 @@
       {
         "consumed_items": [
           {
-            "id": 594039952,
+            "id": 1297784035,
             "quantity": 1
           }
         ],
@@ -200004,7 +200004,7 @@
       {
         "consumed_items": [
           {
-            "id": 1297784035,
+            "id": 594039952,
             "quantity": 1
           }
         ],
@@ -200034,21 +200034,6 @@
       {
         "consumed_items": [
           {
-            "id": 1796533285,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 5,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 165877069,
             "quantity": 1
           }
@@ -200058,6 +200043,21 @@
           "skill_id": 6
         },
         "output_quantity": 15,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1796533285,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 5,
         "possibilities": {},
         "role": "producer"
       },
@@ -200259,21 +200259,6 @@
       {
         "consumed_items": [
           {
-            "id": 331613165,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 3,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1553290400,
             "quantity": 1
           }
@@ -200289,7 +200274,7 @@
       {
         "consumed_items": [
           {
-            "id": 290081930,
+            "id": 331613165,
             "quantity": 1
           }
         ],
@@ -200305,6 +200290,21 @@
         "consumed_items": [
           {
             "id": 242703536,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 3,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 290081930,
             "quantity": 1
           }
         ],
@@ -200544,7 +200544,7 @@
       {
         "consumed_items": [
           {
-            "id": 607668942,
+            "id": 1365704697,
             "quantity": 1
           }
         ],
@@ -200559,7 +200559,7 @@
       {
         "consumed_items": [
           {
-            "id": 1365704697,
+            "id": 607668942,
             "quantity": 1
           }
         ],
@@ -203980,31 +203980,6 @@
       {
         "consumed_items": [
           {
-            "id": 1671660647,
-            "quantity": 1
-          },
-          {
-            "id": 35270576,
-            "quantity": 4
-          },
-          {
-            "id": 711364475,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 100,
-          "skill_id": 10
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.15
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 657081863,
             "quantity": 1
           },
@@ -204020,6 +203995,31 @@
         "level_requirements": {
           "level": 1,
           "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.15
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1671660647,
+            "quantity": 1
+          },
+          {
+            "id": 35270576,
+            "quantity": 4
+          },
+          {
+            "id": 711364475,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 100,
+          "skill_id": 10
         },
         "output_quantity": 1,
         "possibilities": {
@@ -204619,31 +204619,6 @@
       {
         "consumed_items": [
           {
-            "id": 963545550,
-            "quantity": 1
-          },
-          {
-            "id": 296645870,
-            "quantity": 9
-          },
-          {
-            "id": 1014472344,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.3
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 2077008468,
             "quantity": 1
           },
@@ -204658,6 +204633,31 @@
         ],
         "level_requirements": {
           "level": 30,
+          "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.3
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 963545550,
+            "quantity": 1
+          },
+          {
+            "id": 296645870,
+            "quantity": 9
+          },
+          {
+            "id": 1014472344,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
           "skill_id": 6
         },
         "output_quantity": 1,
@@ -206105,7 +206105,7 @@
       {
         "consumed_items": [
           {
-            "id": 1338046652,
+            "id": 453408860,
             "quantity": 1
           }
         ],
@@ -206120,7 +206120,7 @@
       {
         "consumed_items": [
           {
-            "id": 453408860,
+            "id": 1338046652,
             "quantity": 1
           }
         ],
@@ -206195,21 +206195,6 @@
       {
         "consumed_items": [
           {
-            "id": 1703771822,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 150,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 711847037,
             "quantity": 1
           }
@@ -206225,7 +206210,22 @@
       {
         "consumed_items": [
           {
-            "id": 555395604,
+            "id": 1703771822,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 150,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 296986020,
             "quantity": 1
           }
         ],
@@ -206240,7 +206240,7 @@
       {
         "consumed_items": [
           {
-            "id": 296986020,
+            "id": 555395604,
             "quantity": 1
           }
         ],
@@ -206285,21 +206285,6 @@
       {
         "consumed_items": [
           {
-            "id": 1134503739,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 50,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1901286144,
             "quantity": 1
           }
@@ -206316,6 +206301,21 @@
         "consumed_items": [
           {
             "id": 914845320,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 50,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1134503739,
             "quantity": 1
           }
         ],
@@ -206465,21 +206465,6 @@
       {
         "consumed_items": [
           {
-            "id": 346277395,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 50,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1125175444,
             "quantity": 1
           }
@@ -206489,6 +206474,21 @@
           "skill_id": 6
         },
         "output_quantity": 15,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 346277395,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 50,
         "possibilities": {},
         "role": "producer"
       },
@@ -206555,7 +206555,7 @@
       {
         "consumed_items": [
           {
-            "id": 1437399042,
+            "id": 725605566,
             "quantity": 1
           }
         ],
@@ -206570,7 +206570,7 @@
       {
         "consumed_items": [
           {
-            "id": 725605566,
+            "id": 1437399042,
             "quantity": 1
           }
         ],
@@ -206765,7 +206765,7 @@
       {
         "consumed_items": [
           {
-            "id": 2147367716,
+            "id": 1699265042,
             "quantity": 1
           }
         ],
@@ -206780,7 +206780,7 @@
       {
         "consumed_items": [
           {
-            "id": 1699265042,
+            "id": 2147367716,
             "quantity": 1
           }
         ],
@@ -206885,21 +206885,6 @@
       {
         "consumed_items": [
           {
-            "id": 2090523697,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 1,
-        "possibilities": {},
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1264098940,
             "quantity": 1
           }
@@ -206915,7 +206900,7 @@
       {
         "consumed_items": [
           {
-            "id": 799622109,
+            "id": 2090523697,
             "quantity": 1
           }
         ],
@@ -206931,6 +206916,21 @@
         "consumed_items": [
           {
             "id": 318446982,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {},
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 799622109,
             "quantity": 1
           }
         ],
@@ -212730,6 +212730,27 @@
       {
         "consumed_items": [
           {
+            "id": 119486624,
+            "quantity": 1
+          },
+          {
+            "id": 4070004,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 40,
+          "skill_id": 8
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.3
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
             "id": 1388204483,
             "quantity": 1
           },
@@ -212745,27 +212766,6 @@
         "level_requirements": {
           "level": 1,
           "skill_id": 6
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.3
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 119486624,
-            "quantity": 1
-          },
-          {
-            "id": 4070004,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 40,
-          "skill_id": 8
         },
         "output_quantity": 1,
         "possibilities": {
@@ -215408,31 +215408,6 @@
       {
         "consumed_items": [
           {
-            "id": 304830442,
-            "quantity": 1
-          },
-          {
-            "id": 3070004,
-            "quantity": 4
-          },
-          {
-            "id": 3050001,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 30,
-          "skill_id": 8
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.15
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1512222364,
             "quantity": 1
           },
@@ -215448,6 +215423,31 @@
         "level_requirements": {
           "level": 1,
           "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.15
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 304830442,
+            "quantity": 1
+          },
+          {
+            "id": 3070004,
+            "quantity": 4
+          },
+          {
+            "id": 3050001,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 30,
+          "skill_id": 8
         },
         "output_quantity": 1,
         "possibilities": {
@@ -229438,7 +229438,7 @@
       {
         "consumed_items": [
           {
-            "id": 805484336,
+            "id": 1228727651,
             "quantity": 1
           }
         ],
@@ -229453,7 +229453,7 @@
       {
         "consumed_items": [
           {
-            "id": 1228727651,
+            "id": 805484336,
             "quantity": 1
           }
         ],
@@ -229558,7 +229558,7 @@
       {
         "consumed_items": [
           {
-            "id": 964065209,
+            "id": 1445561519,
             "quantity": 1
           }
         ],
@@ -229573,7 +229573,7 @@
       {
         "consumed_items": [
           {
-            "id": 1445561519,
+            "id": 964065209,
             "quantity": 1
           }
         ],
@@ -229918,7 +229918,7 @@
       {
         "consumed_items": [
           {
-            "id": 1363329798,
+            "id": 1557904884,
             "quantity": 1
           }
         ],
@@ -229933,7 +229933,7 @@
       {
         "consumed_items": [
           {
-            "id": 1557904884,
+            "id": 1363329798,
             "quantity": 1
           }
         ],
@@ -230248,7 +230248,7 @@
       {
         "consumed_items": [
           {
-            "id": 2084252589,
+            "id": 2126197692,
             "quantity": 1
           }
         ],
@@ -230263,7 +230263,7 @@
       {
         "consumed_items": [
           {
-            "id": 2126197692,
+            "id": 2084252589,
             "quantity": 1
           }
         ],
@@ -230807,31 +230807,6 @@
       {
         "consumed_items": [
           {
-            "id": 961558426,
-            "quantity": 1
-          },
-          {
-            "id": 6090002,
-            "quantity": 4
-          },
-          {
-            "id": 6070004,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 60,
-          "skill_id": 10
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.075
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1564879150,
             "quantity": 1
           },
@@ -230847,6 +230822,31 @@
         "level_requirements": {
           "level": 1,
           "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.075
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 961558426,
+            "quantity": 1
+          },
+          {
+            "id": 6090002,
+            "quantity": 4
+          },
+          {
+            "id": 6070004,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 60,
+          "skill_id": 10
         },
         "output_quantity": 1,
         "possibilities": {
@@ -231629,27 +231629,6 @@
       {
         "consumed_items": [
           {
-            "id": 969925135,
-            "quantity": 1
-          },
-          {
-            "id": 1610800379,
-            "quantity": 2
-          }
-        ],
-        "level_requirements": {
-          "level": 70,
-          "skill_id": 10
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.3
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 901367887,
             "quantity": 1
           },
@@ -231665,6 +231644,27 @@
         "level_requirements": {
           "level": 1,
           "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.3
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 969925135,
+            "quantity": 1
+          },
+          {
+            "id": 1610800379,
+            "quantity": 2
+          }
+        ],
+        "level_requirements": {
+          "level": 70,
+          "skill_id": 10
         },
         "output_quantity": 1,
         "possibilities": {
@@ -238019,31 +238019,6 @@
       {
         "consumed_items": [
           {
-            "id": 1199804120,
-            "quantity": 1
-          },
-          {
-            "id": 136406464,
-            "quantity": 5
-          },
-          {
-            "id": 1743778001,
-            "quantity": 2
-          }
-        ],
-        "level_requirements": {
-          "level": 80,
-          "skill_id": 10
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.0375
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 264387410,
             "quantity": 1
           },
@@ -238059,6 +238034,31 @@
         "level_requirements": {
           "level": 1,
           "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.0375
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1199804120,
+            "quantity": 1
+          },
+          {
+            "id": 136406464,
+            "quantity": 5
+          },
+          {
+            "id": 1743778001,
+            "quantity": 2
+          }
+        ],
+        "level_requirements": {
+          "level": 80,
+          "skill_id": 10
         },
         "output_quantity": 1,
         "possibilities": {
@@ -241231,31 +241231,6 @@
       {
         "consumed_items": [
           {
-            "id": 745640067,
-            "quantity": 1
-          },
-          {
-            "id": 64403396,
-            "quantity": 5
-          },
-          {
-            "id": 1639666736,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.15
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 1809560712,
             "quantity": 1
           },
@@ -241278,6 +241253,31 @@
         ],
         "level_requirements": {
           "level": 70,
+          "skill_id": 6
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.15
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 745640067,
+            "quantity": 1
+          },
+          {
+            "id": 64403396,
+            "quantity": 5
+          },
+          {
+            "id": 1639666736,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
           "skill_id": 6
         },
         "output_quantity": 1,
@@ -241879,31 +241879,6 @@
       {
         "consumed_items": [
           {
-            "id": 1246471378,
-            "quantity": 1
-          },
-          {
-            "id": 144400630,
-            "quantity": 9
-          },
-          {
-            "id": 214980690,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
-          "level": 1,
-          "skill_id": 6
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.3
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
             "id": 982285702,
             "quantity": 1
           },
@@ -241919,6 +241894,31 @@
         "level_requirements": {
           "level": 100,
           "skill_id": 8
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.3
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 1246471378,
+            "quantity": 1
+          },
+          {
+            "id": 144400630,
+            "quantity": 9
+          },
+          {
+            "id": 214980690,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 1,
+          "skill_id": 6
         },
         "output_quantity": 1,
         "possibilities": {
@@ -243270,6 +243270,27 @@
       {
         "consumed_items": [
           {
+            "id": 44626489,
+            "quantity": 1
+          },
+          {
+            "id": 136406464,
+            "quantity": 2
+          }
+        ],
+        "level_requirements": {
+          "level": 80,
+          "skill_id": 10
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 0.075
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
             "id": 1561194862,
             "quantity": 1
           },
@@ -243285,27 +243306,6 @@
         "level_requirements": {
           "level": 1,
           "skill_id": 6
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 0.075
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 44626489,
-            "quantity": 1
-          },
-          {
-            "id": 136406464,
-            "quantity": 2
-          }
-        ],
-        "level_requirements": {
-          "level": 80,
-          "skill_id": 10
         },
         "output_quantity": 1,
         "possibilities": {
@@ -245043,27 +245043,6 @@
           }
         ],
         "level_requirements": {
-          "level": 70,
-          "skill_id": 13
-        },
-        "output_quantity": 1,
-        "possibilities": {
-          "1": 1.0
-        },
-        "role": "producer"
-      },
-      {
-        "consumed_items": [
-          {
-            "id": 716579225,
-            "quantity": 1
-          },
-          {
-            "id": 253606511,
-            "quantity": 1
-          }
-        ],
-        "level_requirements": {
           "level": 65,
           "skill_id": 13
         },
@@ -245091,6 +245070,27 @@
         "output_quantity": 1,
         "possibilities": {
           "1": 64.0
+        },
+        "role": "producer"
+      },
+      {
+        "consumed_items": [
+          {
+            "id": 716579225,
+            "quantity": 1
+          },
+          {
+            "id": 253606511,
+            "quantity": 1
+          }
+        ],
+        "level_requirements": {
+          "level": 70,
+          "skill_id": 13
+        },
+        "output_quantity": 1,
+        "possibilities": {
+          "1": 1.0
         },
         "role": "producer"
       }
